@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Você ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #6a11cb, #2575fc);
+      color: #fff;
+      text-align: center;
+    }
+
+    .container {
+      padding: 20px 15px;
+    }
+
+    h1 {
+      font-size: 8vw; /* responsivo */
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 5vw;
+    }
+
+    p {
+      font-size: 4.5vw;
+      max-width: 90%;
+      margin: 0 auto 20px;
+      line-height: 1.5;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.15);
+      padding: 15px;
+      border-radius: 20px;
+      margin: 20px auto;
+      max-width: 95%;
+      backdrop-filter: blur(10px);
+    }
+
+    /* GALERIA */
+    .galeria {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .foto {
+      width: 30%;
+      min-width: 100px;
+    }
+
+    .foto img {
+      width: 100%;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    button {
+      background: #fff;
+      color: #6a11cb;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 30px;
+      font-size: 4.5vw;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #e0d4ff;
+      transform: scale(1.05);
+    }
+
+    #mensagemSecreta {
+      display: none;
+      margin-top: 20px;
+      font-size: 5vw;
+      font-weight: bold;
+      animation: aparecer 1s ease;
+      padding: 0 10px;
+    }
+
+    @keyframes aparecer {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* AJUSTE PARA TELAS MAIORES */
+    @media (min-width: 768px) {
+      h1 {
+        font-size: 42px;
+      }
+
+      h2 {
+        font-size: 26px;
+      }
+
+      p {
+        font-size: 18px;
+        max-width: 600px;
+      }
+
+      button {
+        font-size: 18px;
+      }
+
+      #mensagemSecreta {
+        font-size: 22px;
+      }
+
+      .foto img {
+        height: 150px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>💜 Para Você 💜</h1>
+
+    <p>
+      Esse site é uma pequena forma de mostrar o quanto você é especial pra gente.
+      Você merece todo amor do mundo!
+    </p>
+
+    <div class="card">
+      <h2>💬 Mensagem</h2>
+      <p>
+        Obrigado por tudo que você faz por todos nós.
+        Sua força, carinho e amor fazem toda a diferença na nossa vida.
+        Nós te amamos muito 💜
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>📸 Momentos Especiais</h2>
+
+      <div class="galeria">
+        <div class="foto">
+          <img src="https://scontent-gru2-1.xx.fbcdn.net/v/t1.15752-9/574889959_1344902253164820_4738573259070744944_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=9f807c&_nc_ohc=A5crfk_-qisQ7kNvwFIBRK3&_nc_oc=Adpj4Ev7ANNTkM0SRY9atjMjpmgG6-WWXaHh46ydwm84U0jby9LGI4DidifBbJHMIGo&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&_nc_ss=7a30f&oh=03_Q7cD4wFHUmS1RsoXXH9FiRZf3WQU8_QbYAofj0OGuerFRdcW3A&oe=69E54DEF">
+        </div>
+        <div class="foto">
+          <img src="https://video.xx.fbcdn.net/v/t69.46293-2/652875895_2446328869126371_6025395988500088746_n.?stp=dst-jpg_s960x960_tt6&_nc_cat=108&ccb=1-7&_nc_sid=942482&_nc_ohc=1m7pJyQvcgsQ7kNvwExLmQC&_nc_oc=AdoefCL9MEi0C2H1YPWJqtF3nOa15o9sp9PmFeyvbqJudhsXArg8lvnyoW7pKkexvQFHyHM-ex6eGtXXTR4cKw5S&_nc_zt=28&_nc_ht=video.xx&_nc_gid=VHZGRQE7nrzJ3WmAQHZy-g&_nc_ss=7a30f&oh=03_Q7cD4wEwhzDCFun07ePRUSwdHaHiTZFePegTSraZKBvxxu2lXg&oe=69BFAEBE">
+        </div>
+        <div class="foto">
+          <img src="https://video.xx.fbcdn.net/v/t69.46293-2/654481084_880077565021388_7687911872516860813_n.?stp=dst-jpg_s960x960_tt6&_nc_cat=107&ccb=1-7&_nc_sid=942482&_nc_ohc=QjyxVJ0Vh_MQ7kNvwFkoLP6&_nc_oc=AdpXMwfB3pJXMvlmhhCXhxBUPWvc95n6l559t8aXiRziLhDcvTqbUHDEiL1KMcbn4P4RQvLLGRjurOjqBXAPuBAJ&_nc_zt=28&_nc_ht=video.xx&_nc_gid=VGB1E7WqhFgX1Leu45wDTg&_nc_ss=7a30f&oh=03_Q7cD4wGhBNCr0iwhS3BdW3pWvZASzc-DbQVk_tsOcV9Bp6xgxA&oe=69BFA7EC">
+        </div>
+      </div>
+    </div>
+
+    <button onclick="mostrarMensagem()">Clique aqui 💌</button>
+
+    <p id="mensagemSecreta">
+  Oi, sogra! 💜
+Eu e a Sa fizemos esse presentinho pra você se animar e lembrar que sempre estaremos aqui com você.
+
+Você sempre cuidou muito bem dos seus filhos, fez o possível e até o impossível por eles. Você é uma mulher guerreira, forte, incrível e maravilhosa. Só de estar perto de você, as pessoas já se sentem bem e acolhidas.
+
+Não se sinta sozinha. Estaremos sempre aqui com você, para te amar, te proteger e fazer de tudo para te ver bem.
+
+Nós te amamos muito. Obrigado por tudo! 🤍
+
+    </p>
+
+  </div>
+
+  <script>
+    function mostrarMensagem() {
+      document.getElementById("mensagemSecreta").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
